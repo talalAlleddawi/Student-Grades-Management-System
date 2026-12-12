@@ -5,7 +5,7 @@ A console-based Java application for managing student records and grades. It fea
 ![Java](https://img.shields.io/badge/Java-8%2B-orange?logo=openjdk&logoColor=white)
 ![Type](https://img.shields.io/badge/Type-Console%20App-blue)
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-ArrayBag-green)
-![License](https://img.shields.io/github/license/talalAlleddawi/Student-Grades-Management-System)
+![License](https://img.shields.io/github/license/talalAlleddawi/Student-Grades-Management-System?v=2)
 
 ---
 
