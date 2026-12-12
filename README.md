@@ -5,7 +5,7 @@ A console-based Java application for managing student records and grades. It fea
 ![Java](https://img.shields.io/badge/Java-8%2B-orange?logo=openjdk&logoColor=white)
 ![Type](https://img.shields.io/badge/Type-Console%20App-blue)
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-ArrayBag-green)
-![License](https://img.shields.io/github/license/talalAlleddawi/StudentGradesMangementSystem)
+![License](https://img.shields.io/github/license/talalAlleddawi/Student-Grades-Management-System)
 
 ---
 
@@ -124,10 +124,14 @@ flowchart TD
 
 ```
 .
-└── app/
-    ├── ArrayBag.java         # Generic bag (multiset) backed by a resizable array
-    ├── StudentManager.java   # Business logic: students, stats, categories
-    └── Main.java             # Console UI: menu and user interaction
+├── LICENSE
+├── README.md
+└── studentGradesMangementSystem/
+    └── src/
+        └── app/
+            ├── ArrayBag.java
+            ├── StudentManager.java
+            └── Main.java
 ```
 
 | Class | Responsibility |
@@ -147,7 +151,7 @@ flowchart TD
 ### Compile
 
 ```bash
-javac -d out app/*.java
+javac -d out studentGradesMangementSystem/src/app/*.java
 ```
 
 ### Run
